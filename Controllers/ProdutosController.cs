@@ -10,7 +10,7 @@ using AAACAStoreApi.Models;
 
 namespace AAACAStoreApi.Controllers;
 
-// [ApiController] adiciona comportamentos automáticos úteis:
+// [ApiController] adiciona comportamentos automáticos úteis: teste
 
 // - Valida automaticamente o ModelState (dados recebidos)
 
